@@ -1,0 +1,178 @@
+body{
+   margin-left:0px;
+   margin-right:0px;
+}
+#navbar {
+    background: linear-gradient(to right, #87CEEB, #00BFFF);
+}
+
+#navbar .nav-link,
+#navbar .navbar-brand {
+    color: white !important;
+}
+
+.custom-dropdown {
+    background: linear-gradient(to right, #87CEEB, #00BFFF);
+}
+
+.custom-dropdown .dropdown-item:hover {
+    background-color: #747576;
+    color: #fff;
+}
+
+.carousel {
+    max-width: 500px;
+    margin: 20px auto;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.carousel-item img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.info-card {
+    text-align: center;
+    padding: 20px;
+}
+
+.info-card img {
+    width: 60px;
+    margin-bottom: 15px;
+}
+
+.green-banner {
+    background-color: #1e7d22;
+    color: white;
+    padding: 20px;
+    font-size: 1.25rem;
+    border-radius: 15px;
+}
+
+.green-banner a {
+    color: white !important;
+    text-decoration: none;
+}
+
+.green-banner a:hover {
+    text-decoration: underline;
+}
+
+.sell-any {
+    color: grey;
+}
+
+.container-any {
+    background: #f0ffff;
+    border-radius: 15px;
+}
+
+.text-carousel {
+    max-width: 800px;
+    margin: 2rem auto;
+    background:
+    background-size: cover;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.carousel-item {
+    min-height: 200px;
+
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1rem;
+
+}
+
+.fact-title {
+    color: black !important;
+    font-weight: 700;
+    margin-bottom: 0 !important;
+    white-space: nowrap;
+}
+
+.fact-content {
+    font-size: 2rem;
+    line-height: 1.6;
+    color: black;
+
+    font-weight:500px;
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: rgba(40, 167, 69, 0.5);
+    margin: 0 5px;
+    border: none;
+}
+
+.carousel-indicators .active {
+    background-color: #28a745;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #28a745;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    background-size: 60%;
+}
+
+.border-custom-green {
+    border-color: black !important;
+    width:20px;
+}
+
+.inline-img h5 {
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.inline-img {
+    transition: transform 0.3s ease;
+
+}
+
+.inline-img:hover {
+    transform: translateY(-5px);
+}
+
+.bg-opacity-75 {
+    background-color: rgba(0, 0, 0, 0.75) !important;
+}
+
+.app{
+   color:grey;
+   margin-left:20px;
+   margin-top:30px;
+}
+.end{
+   color:green;
+   margin-left:20px;
+   margin-top:10px;
+}
+hr{
+  color:black;
+
+}
+
+
+
+  .input-group .form-control {
+    border-radius: 8px 0 0 8px;
+  }
+
+  .input-group .input-group-text {
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+  }
+
